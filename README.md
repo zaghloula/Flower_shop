@@ -1,4 +1,4 @@
-# 🌸 Floward: Flower Shop
+# 🌸 Flower Shop
 
 An online flower and gift shop built with PHP and MySQL.
 Customers browse flowers and gifts, fill a cart and pay.
